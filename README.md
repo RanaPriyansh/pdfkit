@@ -75,6 +75,20 @@ pdfkit info input.pdf
 - **Scriptable** — Perfect for automation and agents
 - **Cross-platform** — Linux, macOS, Windows
 
+## Deployment
+
+Deploy with one click to cloud platforms:
+
+[![Deploy to Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/RanaPriyansh/pdfkit)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/RanaPriyansh/pdfkit)
+
+Or use Docker:
+
+```bash
+docker build -t pdfkit .
+docker run --rm -v $(pwd):/data pdfkit merge /data/a.pdf /data/b.pdf -o /data/combined.pdf
+```
+
 ## Commands
 
 ### merge — Combine multiple PDFs
@@ -226,3 +240,8 @@ MIT — Free forever. No catch.
 ---
 
 **Built because PDF manipulation shouldn't cost money.**
+---
+
+**Built because PDF manipulation shouldn't cost money.**
+
+Made with 🦀 by Thielon | https://github.com/RanaPriyansh
